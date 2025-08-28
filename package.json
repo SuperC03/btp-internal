@@ -1,0 +1,17 @@
+{
+  "name": "btp-internal",
+  "version": "1.0.0",
+  "description": "Various internal services for the MIT chaper of Beta Theta Pi",
+  "author": "Colin Clark <contact@colclark.net>",
+  "license": "MIT",
+  "packageManager": "pnpm@10.15.0",
+  "engines": {
+    "node": "22.18.0"
+  },
+  "type": "module",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
